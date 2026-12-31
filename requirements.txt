@@ -1,0 +1,6 @@
+numpy
+pandas>=2.2
+matplotlib>=3.6
+scikit-learn>=1.4,<1.14
+xgboost>=2.0
+jupyter

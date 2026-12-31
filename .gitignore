@@ -1,0 +1,9 @@
+Dataset.csv
+*.zip
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+sepsis.ipynb
+sepsis_v2.ipynb
+synthese_sepsis_v2.png
